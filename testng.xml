@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="FlipkartSuite">
+    <test name="FlipkartTests">
+        <classes>
+            <class name="TestCases.FlipkartSearchTestCase"/>
+            <class name="TestCases.FlipkartResultTest"/>
+            <class name="TestCases.Flipkartfiltertest"/>
+            <class name="TestCases.AddcartTest"/>
+        </classes>
+    </test>
+</suite>

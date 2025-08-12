@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="TestCases.AddcartTest">
+        <methods>
+          <include name="placeord"/>
+          <include name="searchmobile"/>
+          <include name="openapp"/>
+          <include name="filter"/>
+          <include name="closeapp"/>
+        </methods>
+      </class> <!-- TestCases.AddcartTest -->
+      <class name="TestRunner.TestRunner">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- TestRunner.TestRunner -->
+      <class name="TestCases.FlipkartSearchTestCase$FlipkartSearchtest">
+        <methods>
+          <include name="searchmobile"/>
+          <include name="openapp"/>
+          <include name="closeapp"/>
+        </methods>
+      </class> <!-- TestCases.FlipkartSearchTestCase$FlipkartSearchtest -->
+      <class name="TestCases.FlipkartResultTest">
+        <methods>
+          <include name="searchmobile"/>
+          <include name="closeapp"/>
+          <include name="openapp"/>
+          <include name="resultclick"/>
+        </methods>
+      </class> <!-- TestCases.FlipkartResultTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
